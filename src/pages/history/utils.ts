@@ -1,5 +1,4 @@
 import { drawRoomService } from '../../services/drawRoomService';
-import type { DrawRoom } from '../../types';
 
 export interface HistoryItem {
   roomId: string;
