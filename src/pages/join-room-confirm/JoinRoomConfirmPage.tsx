@@ -30,7 +30,7 @@ export const JoinRoomConfirmPage: React.FC<JoinRoomConfirmPageProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/50 backdrop-blur-sm">
+    <div className="fixed-overlay fixed inset-0 z-50 flex items-end justify-center bg-black/50 backdrop-blur-sm">
       <div className="w-full max-w-md bg-[#fff4f4] rounded-t-3xl p-6 pb-10 space-y-5 animate-slide-up">
         {/* Ticket icon */}
         <div className="flex justify-center">

@@ -7,7 +7,9 @@ import './index.css';
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <BrowserRouter>
     <CartProvider>
-      <App />
+      <div id="app-frame">
+        <App />
+      </div>
     </CartProvider>
   </BrowserRouter>
 );

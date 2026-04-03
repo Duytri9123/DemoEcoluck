@@ -169,7 +169,7 @@ export const CartPage: React.FC<CartPageProps> = ({ items, onAdd, onRemove, onBa
       </div>
 
       {/* Sticky checkout */}
-      <div className="fixed bottom-0 left-0 right-0 p-4 bg-white/95 backdrop-blur-xl border-t border-[#ffd2d6]/30 z-50">
+      <div className="fixed-overlay fixed bottom-0 left-0 right-0 p-4 bg-white/95 backdrop-blur-xl border-t border-[#ffd2d6]/30 z-50">
         <button
           onClick={handleCheckout}
           disabled={placing || items.length === 0}

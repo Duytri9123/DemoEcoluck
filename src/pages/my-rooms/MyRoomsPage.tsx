@@ -37,7 +37,7 @@ const EmptyRooms: React.FC = () => (
 
 // ─── Bottom CTA ───────────────────────────────────────────────────────────────
 const EarnTicketsCTA: React.FC<{ onPress?: () => void }> = ({ onPress }) => (
-  <div className="fixed bottom-0 left-0 right-0 p-4 bg-[#fff4f4]/90 backdrop-blur-md border-t border-[#ffd2d6]/30">
+  <div className="fixed-overlay fixed bottom-0 left-0 right-0 p-4 bg-[#fff4f4]/90 backdrop-blur-md border-t border-[#ffd2d6]/30">
     <div className="bg-[#4d2128] rounded-2xl p-4 flex items-center justify-between">
       <div>
         <p className="text-[#ffd709] text-[10px] font-black uppercase tracking-wider">Mẹo hay</p>

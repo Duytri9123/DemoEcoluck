@@ -29,7 +29,7 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = ({
   notificationCount = 0,
 }) => {
   return (
-    <nav className="fixed bottom-0 w-full z-50 bg-white/95 backdrop-blur-xl border-t border-zinc-100 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] rounded-t-[2rem]">
+    <nav className="fixed-bar fixed bottom-0 w-full z-50 bg-white/95 backdrop-blur-xl border-t border-zinc-100 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] rounded-t-[2rem]">
       <div className="flex justify-around items-center px-2 py-3 pb-8">
         {TABS.map((tab) => {
           const isActive = activeTab === tab.id;

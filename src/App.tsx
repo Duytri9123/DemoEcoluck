@@ -284,7 +284,7 @@ function JoinRoomConfirmWrapper() {
 
   if (loading) {
     return (
-      <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50">
+      <div className="fixed-overlay fixed inset-0 z-50 flex items-center justify-center bg-black/50">
         <div className="w-12 h-12 rounded-full border-4 border-white border-t-transparent animate-spin" />
       </div>
     );

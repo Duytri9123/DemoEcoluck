@@ -20,7 +20,7 @@ export const TopAppBar: React.FC<TopAppBarProps> = ({
 }) => {
   return (
     <header
-      className={`fixed top-0 w-full z-50 h-16 flex items-center justify-between px-4 ${
+      className={`fixed-bar fixed top-0 w-full z-50 h-16 flex items-center justify-between px-4 ${
         transparent
           ? 'bg-transparent'
           : 'bg-white/80 backdrop-blur-md shadow-sm'

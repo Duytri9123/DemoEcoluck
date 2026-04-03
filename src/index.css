@@ -10,11 +10,115 @@
     -webkit-tap-highlight-color: transparent;
   }
 
+  html, body, #root {
+    height: 100%;
+  }
+
   body {
     font-family: 'Be Vietnam Pro', sans-serif;
-    background-color: #fff4f4;
     color: #4d2128;
     min-height: 100dvh;
     overflow-x: hidden;
+  }
+
+  /* Desktop: gradient background behind the phone frame */
+  @media (min-width: 481px) {
+    body {
+      background: linear-gradient(135deg, #7a000d 0%, #ba0014 40%, #4d2128 100%);
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+    }
+  }
+
+  @media (max-width: 480px) {
+    body {
+      background: #fff4f4;
+    }
+  }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ── Phone frame ─────────────────────────────────────────────────────────── */
+#app-frame {
+  width: 100%;
+  min-height: 100dvh;
+  background: #fff4f4;
+  position: relative;
+}
+
+@media (min-width: 481px) {
+  #app-frame {
+    width: 430px;
+    min-width: 430px;
+    max-width: 430px;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    position: relative;
+    box-shadow:
+      0 0 0 1px rgba(255,255,255,0.08),
+      0 25px 80px rgba(0,0,0,0.6),
+      inset 0 0 0 1px rgba(255,255,255,0.05);
+  }
+
+  /* Decorative glow blobs */
+  body::before {
+    content: '';
+    position: fixed;
+    top: -150px;
+    left: calc(50% - 430px);
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(255,215,9,0.12) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  body::after {
+    content: '';
+    position: fixed;
+    bottom: -150px;
+    right: calc(50% - 430px);
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(255,90,81,0.12) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ── Constrain fixed elements to the frame ── */
+  /* TopAppBar */
+  #app-frame header.fixed-bar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    left: auto;
+    right: auto;
+  }
+
+  /* BottomNavBar */
+  #app-frame nav.fixed-bar {
+    position: sticky;
+    bottom: 0;
+    width: 100%;
+    left: auto;
+    right: auto;
+  }
+
+  /* FloatingCartButton and other fixed overlays */
+  #app-frame .fixed-overlay {
+    position: absolute;
+    left: 0;
+    right: 0;
+  }
+
+  /* Inset overlays (modals, loading) */
+  #app-frame .fixed-overlay.inset-0 {
+    top: 0;
+    bottom: 0;
   }
 }

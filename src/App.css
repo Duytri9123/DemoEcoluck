@@ -1,9 +1,21 @@
-/* EcoLuck App styles */
+/* EcoLuck App styles - additional overrides */
 
-@keyframes spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+/* Constrain fixed elements inside the phone frame on desktop */
+@media (min-width: 481px) {
+  /* TopAppBar and BottomNavBar fixed elements */
+  .app-fixed-top {
+    position: sticky !important;
+    top: 0;
+    width: 100% !important;
+    left: auto !important;
+    right: auto !important;
+  }
+
+  .app-fixed-bottom {
+    position: sticky !important;
+    bottom: 0;
+    width: 100% !important;
+    left: auto !important;
+    right: auto !important;
+  }
 }
-
-.no-scrollbar::-webkit-scrollbar { display: none; }
-.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
